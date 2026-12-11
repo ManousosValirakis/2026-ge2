@@ -140,12 +140,12 @@ https://github.com/sdy60-2026/site/pull/27
 Η συλλογή εικόνων δημιουργήθηκε με στόχο τη συγκεντρωτική παρουσίαση διαφορετικών συσκευών και τεχνολογιών αλληλεπίδρασης μέσω αφής. Ο τίτλος της συγκεκριμένης ενότητας μέσα στο site είναι ο "Συσκευές και τεχνολογίες αλληλεπίδρασης μέσω αφής."
 
 Περιλαμβάνει έξι εικόνες:
-PLATO IV.
+<l>PLATO IV.
 Touchpad.
 IBM Simon.
 Handspring Buck.
 Apple iPhone.
-iPod Touch.
+iPod Touch. </l>
 
 Δημοσιευμένο παραδοτέο:
 
@@ -154,7 +154,9 @@ iPod Touch.
 Αρχείο υλοποίησης: https://sdy60-2026.github.io/site/gallery/touchscreen-interaction-gallery/
 
 Αιτήματα ενσωμάτωσης:
+
 Pull Request #28 – Προσθήκη θεματικής γκαλερί. - https://github.com/sdy60-2026/site/pull/28
+
 Pull Request #29 – Διόρθωση υπερσυνδέσμων της γκαλερί. - https://github.com/sdy60-2026/site/pull/29
 
 ## Μέρος B – Σχεδίαση (Μικρές ομάδες): 20 μονάδες
