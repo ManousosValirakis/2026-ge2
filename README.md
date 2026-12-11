@@ -92,8 +92,10 @@
 <li>Πηγή: Wikimedia Commons.</li>
 <li>Δημοσιευμένο παραδοτέο: https://sdy60-2026.github.io/site/figure/ibm-simon-touchscreen/</li>
 <ul>
+  
 Δευτερη εικόνα - Apple iPhone – Αλληλεπίδραση μέσω πολλαπλής αφής
-  <ul>
+
+<ul>
 Στοιχεία εικόνας:
 <li>Έτος: 2007.</li>
 <li>Κατηγορίες: Συσκευές εισόδου, Ευχρηστία.</li>
@@ -102,7 +104,7 @@
 <li>Άδεια χρήσης: CC BY-SA 2.0.</li>
 <li>Πηγή: Wikimedia Commons.</li>
 <li>Δημοσιευμένο παραδοτέο: https://sdy60-2026.github.io/site/figure/iphone-2007-multitouch/ </li>
-  </ul>
+</ul>
 
 <b>Θεματικές διαφάνειες</b>
 
