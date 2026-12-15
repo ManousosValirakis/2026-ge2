@@ -304,13 +304,11 @@ Chris Zaikis (χ.χ.). FireGuard 112+. Google Play. Διαθέσιμο στο: h
   <em>Εικόνα 5: Οθόνη ενημέρωσης (αυξημένος κίνδυνος) για επίσημες προειδοποιήσεις, με διευκρίνιση ότι πρόκειται για εκπαιδευτική προσομοίωση.</em>
 </p>
 
-Σχεδίαση οθονών χαμηλής πιστότητας στο Figma – Σενάριο Δάφνης 
+[Σχεδίαση οθονών χαμηλής πιστότητας στο Figma – Σενάριο Δάφνης](https://www.figma.com/design/9MOBlBP3wFAyOIJQRYEyWf/%CE%A3%CE%94%CE%A560-%E2%80%93-%CE%93%CE%952-%E2%80%93-%CE%A0%CF%81%CF%89%CF%84%CF%8C%CF%84%CF%85%CF%80%CE%BF-%CE%A0%CF%81%CE%BF%CF%83%CF%84%CE%B1%CF%83%CE%AF%CE%B1%CF%82-%CE%B1%CF%80%CF%8C-%CE%A0%CF%85%CF%81%CE%BA%CE%B1%CE%B3%CE%B9%CE%AD%CF%82?node-id=1-2)
 
-Link : https://www.figma.com/design/9MOBlBP3wFAyOIJQRYEyWf/%CE%A3%CE%94%CE%A560-%E2%80%93-%CE%93%CE%952-%E2%80%93-%CE%A0%CF%81%CF%89%CF%84%CF%8C%CF%84%CF%85%CF%80%CE%BF-%CE%A0%CF%81%CE%BF%CF%83%CF%84%CE%B1%CF%83%CE%AF%CE%B1%CF%82-%CE%B1%CF%80%CF%8C-%CE%A0%CF%85%CF%81%CE%BA%CE%B1%CE%B3%CE%B9%CE%AD%CF%82?node-id=1-2
 
-Διαδραστικό πρωτότυπο Figma – Σενάριο Δάφνης 
+[Διαδραστικό πρωτότυπο Figma – Σενάριο Δάφνης](https://www.figma.com/proto/9MOBlBP3wFAyOIJQRYEyWf/%CE%A3%CE%94%CE%A560-%E2%80%93-%CE%93%CE%952-%E2%80%93-%CE%A0%CF%81%CF%89%CF%84%CF%8C%CF%84%CF%85%CF%80%CE%BF-%CE%A0%CF%81%CE%BF%CF%83%CF%84%CE%B1%CF%83%CE%AF%CE%B1%CF%82-%CE%B1%CF%80%CF%8C-%CE%A0%CF%85%CF%81%CE%BA%CE%B1%CE%B3%CE%B9%CE%AD%CF%82?node-id=1-2&t=FARsveZcEinfO0Sv-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2)
 
-Link : https://www.figma.com/proto/9MOBlBP3wFAyOIJQRYEyWf/%CE%A3%CE%94%CE%A560-%E2%80%93-%CE%93%CE%952-%E2%80%93-%CE%A0%CF%81%CF%89%CF%84%CF%8C%CF%84%CF%85%CF%80%CE%BF-%CE%A0%CF%81%CE%BF%CF%83%CF%84%CE%B1%CF%83%CE%AF%CE%B1%CF%82-%CE%B1%CF%80%CF%8C-%CE%A0%CF%85%CF%81%CE%BA%CE%B1%CE%B3%CE%B9%CE%AD%CF%82?node-id=1-2&t=FARsveZcEinfO0Sv-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A2
 
 <b>Περσόνα 2  Νίκος (Smartwatch και Smartphone)</b>
 
