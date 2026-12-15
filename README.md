@@ -16,8 +16,6 @@
 
 https://github.com/ManousosValirakis
 
-https://github.com/ManousosValirakis/firealert-report.
-
 ΑΜ: 164332
 
 Όνομα-Επώνυμο: Μανούσος Βαλυράκης
