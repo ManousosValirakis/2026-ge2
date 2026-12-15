@@ -332,9 +332,9 @@ Chris Zaikis (χ.χ.). FireGuard 112+. Google Play. Διαθέσιμο στο: h
   <em>Εικόνα 7:Οθόνη επιβεβαίωσης λήψης της προσομοιωμένης επίσημης προειδοποίησης, μετά την επιλογή «Ελήφθη».</em>
 </p>
 
-Σχεδίαση οθονών χαμηλής πιστότητας στο Figma – Σενάριο Νίκου : https://www.figma.com/design/9MOBlBP3wFAyOIJQRYEyWf/%CE%A3%CE%94%CE%A560-%E2%80%93-%CE%93%CE%952-%E2%80%93-%CE%A0%CF%81%CF%89%CF%84%CF%8C%CF%84%CF%85%CF%80%CE%BF-%CE%A0%CF%81%CE%BF%CF%83%CF%84%CE%B1%CF%83%CE%AF%CE%B1%CF%82-%CE%B1%CF%80%CF%8C-%CE%A0%CF%85%CF%81%CE%BA%CE%B1%CE%B3%CE%B9%CE%AD%CF%82?node-id=163-207&t=FARsveZcEinfO0Sv-1
+[Σχεδίαση οθονών χαμηλής πιστότητας στο Figma – Σενάριο Νίκου](https://www.figma.com/design/9MOBlBP3wFAyOIJQRYEyWf/%CE%A3%CE%94%CE%A560-%E2%80%93-%CE%93%CE%952-%E2%80%93-%CE%A0%CF%81%CF%89%CF%84%CF%8C%CF%84%CF%85%CF%80%CE%BF-%CE%A0%CF%81%CE%BF%CF%83%CF%84%CE%B1%CF%83%CE%AF%CE%B1%CF%82-%CE%B1%CF%80%CF%8C-%CE%A0%CF%85%CF%81%CE%BA%CE%B1%CE%B3%CE%B9%CE%AD%CF%82?node-id=163-207&t=FARsveZcEinfO0Sv-1)
 
-Διαδραστικό πρωτότυπο Figma – Νίκου : https://www.figma.com/proto/9MOBlBP3wFAyOIJQRYEyWf/%CE%A3%CE%94%CE%A560-%E2%80%93-%CE%93%CE%952-%E2%80%93-%CE%A0%CF%81%CF%89%CF%84%CF%8C%CF%84%CF%85%CF%80%CE%BF-%CE%A0%CF%81%CE%BF%CF%83%CF%84%CE%B1%CF%83%CE%AF%CE%B1%CF%82-%CE%B1%CF%80%CF%8C-%CE%A0%CF%85%CF%81%CE%BA%CE%B1%CE%B3%CE%B9%CE%AD%CF%82?node-id=163-207&t=VEPCEpT19EVMybzl-1&scaling=min-zoom&content-scaling=fixed&page-id=163%3A206&starting-point-node-id=163%3A207
+[Διαδραστικό πρωτότυπο Figma – Νίκου](https://www.figma.com/proto/9MOBlBP3wFAyOIJQRYEyWf/%CE%A3%CE%94%CE%A560-%E2%80%93-%CE%93%CE%952-%E2%80%93-%CE%A0%CF%81%CF%89%CF%84%CF%8C%CF%84%CF%85%CF%80%CE%BF-%CE%A0%CF%81%CE%BF%CF%83%CF%84%CE%B1%CF%83%CE%AF%CE%B1%CF%82-%CE%B1%CF%80%CF%8C-%CE%A0%CF%85%CF%81%CE%BA%CE%B1%CE%B3%CE%B9%CE%AD%CF%82?node-id=163-207&t=VEPCEpT19EVMybzl-1&scaling=min-zoom&content-scaling=fixed&page-id=163%3A206&starting-point-node-id=163%3A207)
 
 
 <b>Οθόνες smartphone</b>
@@ -379,14 +379,9 @@ Chris Zaikis (χ.χ.). FireGuard 112+. Google Play. Διαθέσιμο στο: h
   <em>Εικόνα12: Οθόνη ενημέρωσης για επίσημες προειδοποιήσεις, χωρίς πραγματική σύνδεση με το σύστημα 112.</em>
 </p>
 
-Σχεδίαση οθονών χαμηλής πιστότητας στο Figma – Σενάριο Νίκου
+[Σχεδίαση οθονών χαμηλής πιστότητας στο Figma – Σενάριο Νίκου](https://www.figma.com/design/9MOBlBP3wFAyOIJQRYEyWf/%CE%A3%CE%94%CE%A560-%E2%80%93-%CE%93%CE%952-%E2%80%93-%CE%A0%CF%81%CF%89%CF%84%CF%8C%CF%84%CF%85%CF%80%CE%BF-%CE%A0%CF%81%CE%BF%CF%83%CF%84%CE%B1%CF%83%CE%AF%CE%B1%CF%82-%CE%B1%CF%80%CF%8C-%CE%A0%CF%85%CF%81%CE%BA%CE%B1%CE%B3%CE%B9%CE%AD%CF%82?node-id=44-2&t=LhP6OyeqSSTEd7pp-1)
 
-Link: https://www.figma.com/design/9MOBlBP3wFAyOIJQRYEyWf/%CE%A3%CE%94%CE%A560-%E2%80%93-%CE%93%CE%952-%E2%80%93-%CE%A0%CF%81%CF%89%CF%84%CF%8C%CF%84%CF%85%CF%80%CE%BF-%CE%A0%CF%81%CE%BF%CF%83%CF%84%CE%B1%CF%83%CE%AF%CE%B1%CF%82-%CE%B1%CF%80%CF%8C-%CE%A0%CF%85%CF%81%CE%BA%CE%B1%CE%B3%CE%B9%CE%AD%CF%82?node-id=44-2&t=LhP6OyeqSSTEd7pp-1
-
-Διαδραστικό πρωτότυπο Figma – Νίκου
-
-Link: https://www.figma.com/proto/9MOBlBP3wFAyOIJQRYEyWf/%CE%A3%CE%94%CE%A560-%E2%80%93-%CE%93%CE%952-%E2%80%93-%CE%A0%CF%81%CF%89%CF%84%CF%8C%CF%84%CF%85%CF%80%CE%BF-%CE%A0%CF%81%CE%BF%CF%83%CF%84%CE%B1%CF%83%CE%AF%CE%B1%CF%82-%CE%B1%CF%80%CF%8C-%CE%A0%CF%85%CF%81%CE%BA%CE%B1%CE%B3%CE%B9%CE%AD%CF%82?node-id=158-93&t=5WLE7zQ7xYb2V8gQ-1&scaling=scale-down&content-scaling=fixed&page-id=44%3A2&starting-point-node-id=158%3A93
-
+[Διαδραστικό πρωτότυπο Figma – Νίκου](https://www.figma.com/proto/9MOBlBP3wFAyOIJQRYEyWf/%CE%A3%CE%94%CE%A560-%E2%80%93-%CE%93%CE%952-%E2%80%93-%CE%A0%CF%81%CF%89%CF%84%CF%8C%CF%84%CF%85%CF%80%CE%BF-%CE%A0%CF%81%CE%BF%CF%83%CF%84%CE%B1%CF%83%CE%AF%CE%B1%CF%82-%CE%B1%CF%80%CF%8C-%CE%A0%CF%85%CF%81%CE%BA%CE%B1%CE%B3%CE%B9%CE%AD%CF%82?node-id=158-93&t=5WLE7zQ7xYb2V8gQ-1&scaling=scale-down&content-scaling=fixed&page-id=44%3A2&starting-point-node-id=158%3A93)
 
 
 ## Μέρος Γ - Αρχική υλοποίηση και αξιολόγηση: 30 μονάδες
@@ -586,6 +581,7 @@ https://github.com/ManousosValirakis/firealert-volunteer/actions
 
 Επίσης όπως αναφέραμε και παραπάνω, τα free tokens εξαντλήθηκαν κατα το πρώτο σενάριο, και όταν στο δεύτερο πήγαμε να δημοσιεύσουμε το λειτουργικό, δεν μπορούσαμε, ετσι καταφύγαμε στην λύση του Github pages
 
+
 <b>Bolt.new</b>
 
 Το δεύτερο εργαλείο ανάπτυξης που χρησιμοποιήσαμε είναι το Bolt.new. 
@@ -630,8 +626,8 @@ Link: https://github.com/sdy60-2026/firealert-bolt?utm_source
 
 Στα ακόλουθα στιγμιότυπα παρουσιάζεται η ενδεικτική ροή αλληλεπίδρασης του εθελοντή πυροπροστασίας, από τη λήψη και την επιβεβαίωση της προειδοποίησης στο smartwatch έως την προβολή των περιβαλλοντικών μετρήσεων, των οδηγιών προστασίας και των προσομοιωμένων επίσημων προειδοποιήσεων στο smartphone.
 
-●	Διαδραστικό πρωτότυπο – Bolt.new
-●	Πηγαίος κώδικας και τεκμηρίωση – Ομαδικό αποθετήριο GitHub
+●	[Διαδραστικό πρωτότυπο – Bolt.new](https://firealert-volunteer-y7wv.bolt.host/)
+●	[Πηγαίος κώδικας και τεκμηρίωση – Ομαδικό αποθετήριο GitHub](https://github.com/sdy60-2026/firealert-volunteer-bolt)
 
 <p align="center">
   <img src="images/Bolt_eik_4.jpg" width="300">
@@ -658,8 +654,11 @@ Link: https://github.com/sdy60-2026/firealert-bolt?utm_source
 </p>
 
 ➔	Εμπειρική αξιολόγηση του εργαλείου Bolt.new
+
 To Bolt.new αποτελεί ένα ιδιαίτερα αποτελεσματικό εργαλείο για την ταχεία ανάπτυξη διαδραστικών πρωτοτύπων εφαρμογών, με τη χρήση μεγάλων γλωσσικών μοντέλων (LLMs). 
+
 Μέσω της εισαγωγής οδηγιών σε φυσική γλώσσα (prompts), καταφέραμε να δημιουργήσουμε ένα λειτουργικό πρωτότυπο της εφαρμογής FireAlert, το οποίο ενσωματώνει διαδραστικό γεωγραφικό χάρτη, προσομοιωμένα δεδομένα αισθητήρων και συγχρονισμένες ειδοποιήσεις σε περιβάλλον προσομοίωσης smartphone και smartwatch. 
+
 Και σε αυτήν την πλατφόρμα, μπορούμε το παραχθέν λειτουργικό να το κατεβάσουμε και να το μετατρέψουμε σε αρχείο PWA (Progressive Web App) για Android και iPhone, καθώς επίσης και σε APK, μέσω πάλι του εργαλείου Capacitor για λειτουργία μόνο σε Android. Εδώ ο κώδικας μπορεί να κατέβει απευθείας στον υπολογιστή μας μέσω της πλατφόρμας του Bolt.new.
 
 ●	Πλεονεκτήματα
@@ -733,7 +732,7 @@ To Bolt.new αποτελεί ένα ιδιαίτερα αποτελεσματι�
 
 Οι λειτουργικές δοκιμές πραγματοποιήθηκαν με σκοπό να εξεταστεί η συμπεριφορά των δύο πρωτοτύπων κατά την εναλλαγή διαφορετικών σεναρίων κινδύνου, την παρουσίαση μετρήσεων αισθητήρων και την ενημέρωση των χρηστών μέσω smartphone και smartwatch. Κατά την ανάπτυξη με το Bolt.new εντοπίστηκαν προβλήματα στην απεικόνιση του χάρτη, τα οποία αντιμετωπίστηκαν με συμπληρωματικές οδηγίες και επαναληπτικές δοκιμές. 
 
-Ανάλυση αποτελεσμάτων
+<ins>Ανάλυση αποτελεσμάτων</ins>
 
 Από τη συγκριτική αξιολόγηση διαπιστώσαμε ότι και τα δύο εργαλεία ανταποκρίθηκαν ικανοποιητικά στις βασικές λειτουργικές απαιτήσεις της εφαρμογής FireAlert, επιτρέποντας την ανάπτυξη διαδραστικών πρωτοτύπων χωρίς να απαιτείται η συγγραφή του συνόλου του πηγαίου κώδικα από την αρχή.
 
@@ -747,7 +746,7 @@ To Bolt.new αποτελεί ένα ιδιαίτερα αποτελεσματι�
 
 Συνολικά, διαπιστώσαμε ότι η αξιοποίηση μεγάλων γλωσσικών μοντέλων διευκολύνει σημαντικά τη διαδικασία πρωτοτυποποίησης, χωρίς ωστόσο να εξαλείφει την ανάγκη ανθρώπινης επίβλεψης, λειτουργικών δοκιμών και ελέγχου της ορθότητας του παραγόμενου αποτελέσματος.
 
-Συμπεράσματα τεχνολογικής εφικτότητας
+<ins>Συμπεράσματα τεχνολογικής εφικτότητας</ins>
 
 Μέσω της ανάπτυξης και της εμπειρικής αξιολόγησης των δύο διαδραστικών πρωτοτύπων διαπιστώσαμε ότι οι βασικές λειτουργίες της προτεινόμενης εφαρμογής FireAlert είναι τεχνολογικά εφικτές σε επίπεδο πρωτοτύπου, με αξιοποίηση υφιστάμενων εργαλείων ανάπτυξης και βιβλιοθηκών λογισμικού.
 
