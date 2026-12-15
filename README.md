@@ -12,7 +12,9 @@
 
 Πατήστε το κουμπί της επεξεργασίας και συμπληρώστε τα παρακάτω στοιχεία:
 
-Αποθετήριο: 
+Αποθετήριο: https://github.com/ManousosValirakis/2026-ge2
+https://github.com/ManousosValirakis
+https://github.com/ManousosValirakis/firealert-report.
 
 ΑΜ: 164332
 
